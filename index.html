@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Landing — Nav Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" role="navigation" aria-label="Primary navigation">
+    <div class="nav__container">
+      <a class="nav__logo" href="#home">SkillCraft</a>
+
+      <!-- hamburger for mobile -->
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav class="nav__menu" id="primary-menu" aria-label="Main menu">
+        <a class="nav__link" href="#home">Home</a>
+        <a class="nav__link" href="#features">Features</a>
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home"><h1>Home</h1><p>Hero content…</p></section>
+    <section id="features"><h2>Features</h2><p>Feature content…</p></section>
+    <section id="about"><h2>About</h2><p>About content…</p></section>
+    <section id="contact"><h2>Contact</h2><p>Contact content…</p></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
